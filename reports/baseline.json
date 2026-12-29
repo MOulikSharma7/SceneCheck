@@ -1,0 +1,599 @@
+{
+  "platform": "Windows",
+  "python": "3.13.5",
+  "versions": {
+    "piper-tts": "1.9.3",
+    "faster-whisper": "1.2.1",
+    "onnxruntime": "1.32.0",
+    "ctranslate2": "4.9.5"
+  },
+  "device": "cpu",
+  "summary": {
+    "hi": {
+      "takes": 6,
+      "wer": 0.4286,
+      "cer": 0.1463,
+      "tts_rtf": 0.083,
+      "asr_rtf": 1.207,
+      "empty": 0
+    },
+    "mr": {
+      "takes": 6,
+      "wer": 0.8667,
+      "cer": 0.3241,
+      "tts_rtf": 0.075,
+      "asr_rtf": 1.152,
+      "empty": 0
+    },
+    "en": {
+      "takes": 6,
+      "wer": 0.0233,
+      "cer": 0.0173,
+      "tts_rtf": 0.075,
+      "asr_rtf": 1.159,
+      "empty": 0
+    }
+  },
+  "rows": [
+    {
+      "id": "tea-hi",
+      "take": "A",
+      "language": "hi",
+      "reference": "तुम चाय लोगे?",
+      "transcript": "तुम चाई लोगे",
+      "voice": "piper/hi_IN-priyamvada-medium.onnx",
+      "seconds": 1.08,
+      "synthesis_ms": 214,
+      "asr_ms": 2325,
+      "synthesis_rtf": 0.198,
+      "continuity": {
+        "future": [],
+        "unknown": [],
+        "forms": [
+          "तुम"
+        ],
+        "shift": false
+      },
+      "word_edits": 1,
+      "words": 3,
+      "wer": 0.3333,
+      "char_edits": 1,
+      "chars": 10,
+      "cer": 0.1,
+      "prompted": {
+        "transcript": "तुम चाई लोगे",
+        "word_edits": 1,
+        "words": 3,
+        "wer": 0.3333,
+        "char_edits": 1,
+        "chars": 10,
+        "cer": 0.1
+      }
+    },
+    {
+      "id": "tea-hi",
+      "take": "B",
+      "language": "hi",
+      "reference": "आप चाय लेंगे?",
+      "transcript": "अप चाई लिंगे",
+      "voice": "piper/hi_IN-priyamvada-medium.onnx",
+      "seconds": 1.149,
+      "synthesis_ms": 101,
+      "asr_ms": 2297,
+      "synthesis_rtf": 0.087,
+      "continuity": {
+        "future": [],
+        "unknown": [],
+        "forms": [
+          "आप"
+        ],
+        "shift": true
+      },
+      "word_edits": 3,
+      "words": 3,
+      "wer": 1.0,
+      "char_edits": 3,
+      "chars": 10,
+      "cer": 0.3,
+      "prompted": {
+        "transcript": "आप चाई लिंगे",
+        "word_edits": 2,
+        "words": 3,
+        "wer": 0.6667,
+        "char_edits": 2,
+        "chars": 10,
+        "cer": 0.2
+      }
+    },
+    {
+      "id": "card-hi",
+      "take": "A",
+      "language": "hi",
+      "reference": "आज डाक से तुम्हारी शादी का कार्ड मिला।",
+      "transcript": "आज दाख से तुमहारी शादी का कार्द मिला.",
+      "voice": "piper/hi_IN-priyamvada-medium.onnx",
+      "seconds": 3.03,
+      "synthesis_ms": 213,
+      "asr_ms": 2768,
+      "synthesis_rtf": 0.07,
+      "continuity": {
+        "future": [],
+        "unknown": [],
+        "forms": [],
+        "shift": null
+      },
+      "word_edits": 3,
+      "words": 8,
+      "wer": 0.375,
+      "char_edits": 4,
+      "chars": 30,
+      "cer": 0.1333,
+      "prompted": {
+        "transcript": "आज दाख से तुमहारी शादी का कार्द मिला",
+        "word_edits": 3,
+        "words": 8,
+        "wer": 0.375,
+        "char_edits": 4,
+        "chars": 30,
+        "cer": 0.1333
+      }
+    },
+    {
+      "id": "card-hi",
+      "take": "B",
+      "language": "hi",
+      "reference": "रविवार को झील के पास वाले होटल में शादी है।",
+      "transcript": "रविवार को जील के पास वाले होतल में शादी है.",
+      "voice": "piper/hi_IN-priyamvada-medium.onnx",
+      "seconds": 3.541,
+      "synthesis_ms": 239,
+      "asr_ms": 2861,
+      "synthesis_rtf": 0.068,
+      "continuity": {
+        "future": [
+          "venue"
+        ],
+        "unknown": [],
+        "forms": [],
+        "shift": null
+      },
+      "word_edits": 2,
+      "words": 10,
+      "wer": 0.2,
+      "char_edits": 2,
+      "chars": 33,
+      "cer": 0.0606,
+      "prompted": {
+        "transcript": "रविवार को जील के पास वाले होतल में शादी है.",
+        "word_edits": 2,
+        "words": 10,
+        "wer": 0.2,
+        "char_edits": 2,
+        "chars": 33,
+        "cer": 0.0606
+      }
+    },
+    {
+      "id": "train-hi",
+      "take": "A",
+      "language": "hi",
+      "reference": "आखिरी ट्रेन निकल गई है।",
+      "transcript": "अखरी त्रें निकल गई है.",
+      "voice": "piper/hi_IN-priyamvada-medium.onnx",
+      "seconds": 1.8,
+      "synthesis_ms": 135,
+      "asr_ms": 2908,
+      "synthesis_rtf": 0.075,
+      "continuity": {
+        "future": [],
+        "unknown": [],
+        "forms": [],
+        "shift": null
+      },
+      "word_edits": 2,
+      "words": 5,
+      "wer": 0.4,
+      "char_edits": 4,
+      "chars": 18,
+      "cer": 0.2222,
+      "prompted": {
+        "transcript": "आखरी त्रें निकल गए।",
+        "word_edits": 4,
+        "words": 5,
+        "wer": 0.8,
+        "char_edits": 6,
+        "chars": 18,
+        "cer": 0.3333
+      }
+    },
+    {
+      "id": "train-hi",
+      "take": "B",
+      "language": "hi",
+      "reference": "अगली गाड़ी सुबह छह बजे आएगी।",
+      "transcript": "अबली गाडी सुबहा 6 बजे आएगी.",
+      "voice": "piper/hi_IN-priyamvada-medium.onnx",
+      "seconds": 2.577,
+      "synthesis_ms": 194,
+      "asr_ms": 2742,
+      "synthesis_rtf": 0.075,
+      "continuity": {
+        "future": [],
+        "unknown": [
+          "timetable"
+        ],
+        "forms": [],
+        "shift": null
+      },
+      "word_edits": 4,
+      "words": 6,
+      "wer": 0.6667,
+      "char_edits": 4,
+      "chars": 22,
+      "cer": 0.1818,
+      "prompted": {
+        "transcript": "अबली गाडी सुबहा चहेध बजे आएगी.",
+        "word_edits": 4,
+        "words": 6,
+        "wer": 0.6667,
+        "char_edits": 6,
+        "chars": 22,
+        "cer": 0.2727
+      }
+    },
+    {
+      "id": "tea-mr",
+      "take": "A",
+      "language": "mr",
+      "reference": "तू चहा घेणार का?",
+      "transcript": "तुज चाहा गेनार का?",
+      "voice": "piper/mr_IN-google-medium.onnx",
+      "seconds": 1.567,
+      "synthesis_ms": 103,
+      "asr_ms": 2708,
+      "synthesis_rtf": 0.065,
+      "continuity": {
+        "future": [],
+        "unknown": [],
+        "forms": [
+          "तू"
+        ],
+        "shift": false
+      },
+      "word_edits": 3,
+      "words": 4,
+      "wer": 0.75,
+      "char_edits": 5,
+      "chars": 12,
+      "cer": 0.4167,
+      "prompted": {
+        "transcript": "तुचा हा गेनार का?",
+        "word_edits": 3,
+        "words": 4,
+        "wer": 0.75,
+        "char_edits": 4,
+        "chars": 12,
+        "cer": 0.3333
+      }
+    },
+    {
+      "id": "tea-mr",
+      "take": "B",
+      "language": "mr",
+      "reference": "तुम्ही चहा घेणार का?",
+      "transcript": "तुमी चाहा गेना का?",
+      "voice": "piper/mr_IN-google-medium.onnx",
+      "seconds": 1.649,
+      "synthesis_ms": 147,
+      "asr_ms": 2321,
+      "synthesis_rtf": 0.089,
+      "continuity": {
+        "future": [],
+        "unknown": [],
+        "forms": [
+          "तुम्ही"
+        ],
+        "shift": true
+      },
+      "word_edits": 3,
+      "words": 4,
+      "wer": 0.75,
+      "char_edits": 6,
+      "chars": 16,
+      "cer": 0.375,
+      "prompted": {
+        "transcript": "तुमी चाहा गेना का?",
+        "word_edits": 3,
+        "words": 4,
+        "wer": 0.75,
+        "char_edits": 6,
+        "chars": 16,
+        "cer": 0.375
+      }
+    },
+    {
+      "id": "card-mr",
+      "take": "A",
+      "language": "mr",
+      "reference": "आज तुझ्या लग्नाची पत्रिका पोस्टाने आली.",
+      "transcript": "आस तुजा लगनाची पत्रिका पोस्टाने आली.",
+      "voice": "piper/mr_IN-google-medium.onnx",
+      "seconds": 2.914,
+      "synthesis_ms": 215,
+      "asr_ms": 3183,
+      "synthesis_rtf": 0.074,
+      "continuity": {
+        "future": [],
+        "unknown": [],
+        "forms": [],
+        "shift": null
+      },
+      "word_edits": 3,
+      "words": 6,
+      "wer": 0.5,
+      "char_edits": 5,
+      "chars": 33,
+      "cer": 0.1515,
+      "prompted": {
+        "transcript": "आस तुजा लगनाची पत्रिका पोस्टाने आली.",
+        "word_edits": 3,
+        "words": 6,
+        "wer": 0.5,
+        "char_edits": 5,
+        "chars": 33,
+        "cer": 0.1515
+      }
+    },
+    {
+      "id": "card-mr",
+      "take": "B",
+      "language": "mr",
+      "reference": "रविवारी तलावाजवळच्या हॉटेलमध्ये लग्न आहे.",
+      "transcript": "अविवारी तलावाजवाचा हाडल मदे लदना है",
+      "voice": "piper/mr_IN-google-medium.onnx",
+      "seconds": 3.123,
+      "synthesis_ms": 234,
+      "asr_ms": 2849,
+      "synthesis_rtf": 0.075,
+      "continuity": {
+        "future": [
+          "venue"
+        ],
+        "unknown": [],
+        "forms": [],
+        "shift": null
+      },
+      "word_edits": 6,
+      "words": 5,
+      "wer": 1.2,
+      "char_edits": 14,
+      "chars": 36,
+      "cer": 0.3889,
+      "prompted": {
+        "transcript": "पविवारी तलावाजवाचा हाडल मदे लदना हे.",
+        "word_edits": 6,
+        "words": 5,
+        "wer": 1.2,
+        "char_edits": 13,
+        "chars": 36,
+        "cer": 0.3611
+      }
+    },
+    {
+      "id": "train-mr",
+      "take": "A",
+      "language": "mr",
+      "reference": "शेवटची गाडी निघून गेली आहे.",
+      "transcript": "शेववची गाली निगून के लिया है",
+      "voice": "piper/mr_IN-google-medium.onnx",
+      "seconds": 2.38,
+      "synthesis_ms": 180,
+      "asr_ms": 2683,
+      "synthesis_rtf": 0.075,
+      "continuity": {
+        "future": [],
+        "unknown": [],
+        "forms": [],
+        "shift": null
+      },
+      "word_edits": 6,
+      "words": 5,
+      "wer": 1.2,
+      "char_edits": 8,
+      "chars": 22,
+      "cer": 0.3636,
+      "prompted": {
+        "transcript": "शेववची गाली निगून गिली आहे.",
+        "word_edits": 4,
+        "words": 5,
+        "wer": 0.8,
+        "char_edits": 4,
+        "chars": 22,
+        "cer": 0.1818
+      }
+    },
+    {
+      "id": "train-mr",
+      "take": "B",
+      "language": "mr",
+      "reference": "पुढची गाडी सकाळी सहा वाजता येईल.",
+      "transcript": "पूर्ची गानी सकाई सहा वास्ता येल",
+      "voice": "piper/mr_IN-google-medium.onnx",
+      "seconds": 2.577,
+      "synthesis_ms": 192,
+      "asr_ms": 2631,
+      "synthesis_rtf": 0.075,
+      "continuity": {
+        "future": [],
+        "unknown": [
+          "timetable"
+        ],
+        "forms": [],
+        "shift": null
+      },
+      "word_edits": 5,
+      "words": 6,
+      "wer": 0.8333,
+      "char_edits": 9,
+      "chars": 26,
+      "cer": 0.3462,
+      "prompted": {
+        "transcript": "पूर्ची गानी सकाई सहा वास्ता येल.",
+        "word_edits": 5,
+        "words": 6,
+        "wer": 0.8333,
+        "char_edits": 9,
+        "chars": 26,
+        "cer": 0.3462
+      }
+    },
+    {
+      "id": "tea-en",
+      "take": "A",
+      "language": "en",
+      "reference": "Want some tea?",
+      "transcript": "Want some tea?",
+      "voice": "piper/en_US-lessac-medium.onnx",
+      "seconds": 1.01,
+      "synthesis_ms": 71,
+      "asr_ms": 2133,
+      "synthesis_rtf": 0.07,
+      "continuity": {
+        "future": [],
+        "unknown": [],
+        "forms": [],
+        "shift": null
+      },
+      "word_edits": 0,
+      "words": 3,
+      "wer": 0.0,
+      "char_edits": 0,
+      "chars": 11,
+      "cer": 0.0
+    },
+    {
+      "id": "tea-en",
+      "take": "B",
+      "language": "en",
+      "reference": "Would you care for some tea?",
+      "transcript": "Would you care for some tea?",
+      "voice": "piper/en_US-lessac-medium.onnx",
+      "seconds": 1.358,
+      "synthesis_ms": 103,
+      "asr_ms": 2030,
+      "synthesis_rtf": 0.076,
+      "continuity": {
+        "future": [],
+        "unknown": [],
+        "forms": [],
+        "shift": null
+      },
+      "word_edits": 0,
+      "words": 6,
+      "wer": 0.0,
+      "char_edits": 0,
+      "chars": 22,
+      "cer": 0.0
+    },
+    {
+      "id": "card-en",
+      "take": "A",
+      "language": "en",
+      "reference": "Your wedding invitation came in the mail today.",
+      "transcript": "Your wedding invitation came in the mail today.",
+      "voice": "piper/en_US-lessac-medium.onnx",
+      "seconds": 2.345,
+      "synthesis_ms": 182,
+      "asr_ms": 2150,
+      "synthesis_rtf": 0.078,
+      "continuity": {
+        "future": [],
+        "unknown": [],
+        "forms": [],
+        "shift": null
+      },
+      "word_edits": 0,
+      "words": 8,
+      "wer": 0.0,
+      "char_edits": 0,
+      "chars": 39,
+      "cer": 0.0
+    },
+    {
+      "id": "card-en",
+      "take": "B",
+      "language": "en",
+      "reference": "The wedding is on Sunday at the hotel by the lake.",
+      "transcript": "The wedding is on Sunday at the hotel by the lake.",
+      "voice": "piper/en_US-lessac-medium.onnx",
+      "seconds": 2.31,
+      "synthesis_ms": 169,
+      "asr_ms": 2155,
+      "synthesis_rtf": 0.073,
+      "continuity": {
+        "future": [
+          "venue"
+        ],
+        "unknown": [],
+        "forms": [],
+        "shift": null
+      },
+      "word_edits": 0,
+      "words": 11,
+      "wer": 0.0,
+      "char_edits": 0,
+      "chars": 39,
+      "cer": 0.0
+    },
+    {
+      "id": "train-en",
+      "take": "A",
+      "language": "en",
+      "reference": "The last train has already left.",
+      "transcript": "The last train has already left.",
+      "voice": "piper/en_US-lessac-medium.onnx",
+      "seconds": 1.73,
+      "synthesis_ms": 139,
+      "asr_ms": 2086,
+      "synthesis_rtf": 0.08,
+      "continuity": {
+        "future": [],
+        "unknown": [],
+        "forms": [],
+        "shift": null
+      },
+      "word_edits": 0,
+      "words": 6,
+      "wer": 0.0,
+      "char_edits": 0,
+      "chars": 26,
+      "cer": 0.0
+    },
+    {
+      "id": "train-en",
+      "take": "B",
+      "language": "en",
+      "reference": "The next train arrives at six in the morning.",
+      "transcript": "The next train arrives at 6 in the morning.",
+      "voice": "piper/en_US-lessac-medium.onnx",
+      "seconds": 2.287,
+      "synthesis_ms": 166,
+      "asr_ms": 2239,
+      "synthesis_rtf": 0.073,
+      "continuity": {
+        "future": [],
+        "unknown": [
+          "timetable"
+        ],
+        "forms": [],
+        "shift": null
+      },
+      "word_edits": 1,
+      "words": 9,
+      "wer": 0.1111,
+      "char_edits": 3,
+      "chars": 36,
+      "cer": 0.0833
+    }
+  ]
+}

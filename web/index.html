@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>SceneCheck — Dialogue lab</title>
+    <link rel="stylesheet" href="/static/style.css" />
+    <script defer src="/static/app.js"></script>
+  </head>
+  <body>
+    <main>
+      <header>
+        <strong>Scene<i>Check</i></strong
+        ><span>Dialogue lab &nbsp; / &nbsp; Local CPU</span
+        ><a href="/docs">API ↗</a>
+      </header>
+      <div class="bar">
+        <section>
+          <small id="count">SCENE 01</small>
+          <h1 id="title">The invitation</h1>
+        </section>
+        <div class="controls">
+          <label>Scene<select id="scene"></select></label
+          ><label
+            >Language<select id="language">
+              <option value="hi">Hindi</option>
+              <option value="mr">Marathi</option>
+              <option value="en">English</option>
+            </select></label
+          >
+        </div>
+      </div>
+      <p id="hint"></p>
+      <div class="grid" id="grid"></div>
+      <details id="story">
+        <summary>Story facts &amp; episode settings</summary>
+        <p>
+          Facts are editor annotations. Change the labels with your script. One
+          line per take, separated by commas. Episode numbers mark when this
+          character learns each fact.
+        </p>
+        <div class="controls">
+          <label
+            >Episode<input
+              type="number"
+              min="1"
+              max="9999"
+              id="episode" /></label
+          ><label>Usual address<select id="usual"></select></label>
+        </div>
+        <label>Known facts as JSON<input id="known" /></label>
+        <div class="grid">
+          <label>Take A facts<input id="facts0" /></label
+          ><label>Take B facts<input id="facts1" /></label>
+        </div>
+      </details>
+      <div class="bar action">
+        <button id="run" disabled>Generate &amp; evaluate both takes</button>
+        <p role="status" id="status">Loading local examples…</p>
+      </div>
+      <section id="editor" hidden>
+        <h2>Editor’s decision</h2>
+        <div class="controls">
+          <select id="pick" aria-label="Decision">
+            <option>Keep A</option>
+            <option>Keep B</option>
+            <option>Retake</option></select
+          ><input
+            id="notes"
+            placeholder="What should the listener feel?"
+            aria-label="Editor notes"
+          /><button id="export">Export JSON ↓</button>
+        </div>
+      </section>
+      <section id="bench">
+        <small>REFERENCE RUN &nbsp; / &nbsp; 18 TAKES</small>
+        <h2>Where does the transcript drift?</h2>
+        <p>
+          The same audio is decoded with and without a writing-system hint.
+          English uses a single pass. Lower error rates mean closer transcripts.
+          Rates can exceed 100% when words are added.
+        </p>
+        <div class="scroll">
+          <table>
+            <thead>
+              <tr>
+                <th>Language</th>
+                <th>Default WER</th>
+                <th>Hint WER</th>
+                <th>Default CER</th>
+                <th>Speech RTF</th>
+              </tr>
+            </thead>
+            <tbody id="summary"></tbody>
+          </table>
+        </div>
+        <p>
+          WER counts word edits. CER counts Unicode code point edits. RTF is
+          synthesis time divided by audio duration. Transcription mistakes can
+          come from either model.
+        </p>
+        <details>
+          <summary>Compare the 18 transcripts</summary>
+          <div class="scroll">
+            <table id="pairs">
+              <thead>
+                <tr>
+                  <th>Take</th>
+                  <th>Script</th>
+                  <th>Default</th>
+                  <th>With hint</th>
+                </tr>
+              </thead>
+              <tbody id="records"></tbody>
+            </table>
+          </div>
+        </details>
+        <a href="/api/report">Open raw report ↗</a>
+      </section>
+      <footer>
+        SceneCheck &nbsp; / &nbsp; Piper × faster-whisper &nbsp; / &nbsp; Studio
+        prototype
+      </footer>
+    </main>
+    <template id="take"
+      ><article>
+        <div class="bar"><small></small><span class="tag"></span></div>
+        <textarea rows="2" maxlength="220"></textarea>
+        <section hidden>
+          <div class="wave"></div>
+          <audio controls></audio><small>HEARD BY WHISPER</small>
+          <p class="heard"></p>
+          <p class="metrics"></p>
+          <p class="checks"></p>
+        </section></article
+    ></template>
+  </body>
+</html>

@@ -1,0 +1,224 @@
+[
+  {
+    "id": "tea-hi",
+    "title": "The invitation",
+    "scene": {
+      "language": "hi",
+      "usual": "तुम",
+      "episode": 4,
+      "known": {},
+      "takes": [
+        {
+          "line": "तुम चाय लोगे?",
+          "facts": []
+        },
+        {
+          "line": "आप चाय लेंगे?",
+          "facts": []
+        }
+      ]
+    }
+  },
+  {
+    "id": "card-hi",
+    "title": "The wedding venue",
+    "scene": {
+      "language": "hi",
+      "usual": "तुम",
+      "episode": 4,
+      "known": {
+        "wedding": 4,
+        "venue": 5
+      },
+      "takes": [
+        {
+          "line": "आज डाक से तुम्हारी शादी का कार्ड मिला।",
+          "facts": [
+            "wedding"
+          ]
+        },
+        {
+          "line": "रविवार को झील के पास वाले होटल में शादी है।",
+          "facts": [
+            "wedding",
+            "venue"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "train-hi",
+    "title": "The last train",
+    "scene": {
+      "language": "hi",
+      "usual": "तुम",
+      "episode": 4,
+      "known": {
+        "departure": 2
+      },
+      "takes": [
+        {
+          "line": "आखिरी ट्रेन निकल गई है।",
+          "facts": [
+            "departure"
+          ]
+        },
+        {
+          "line": "अगली गाड़ी सुबह छह बजे आएगी।",
+          "facts": [
+            "timetable"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "tea-mr",
+    "title": "The invitation",
+    "scene": {
+      "language": "mr",
+      "usual": "तू",
+      "episode": 4,
+      "known": {},
+      "takes": [
+        {
+          "line": "तू चहा घेणार का?",
+          "facts": []
+        },
+        {
+          "line": "तुम्ही चहा घेणार का?",
+          "facts": []
+        }
+      ]
+    }
+  },
+  {
+    "id": "card-mr",
+    "title": "The wedding venue",
+    "scene": {
+      "language": "mr",
+      "usual": "तू",
+      "episode": 4,
+      "known": {
+        "wedding": 4,
+        "venue": 5
+      },
+      "takes": [
+        {
+          "line": "आज तुझ्या लग्नाची पत्रिका पोस्टाने आली.",
+          "facts": [
+            "wedding"
+          ]
+        },
+        {
+          "line": "रविवारी तलावाजवळच्या हॉटेलमध्ये लग्न आहे.",
+          "facts": [
+            "wedding",
+            "venue"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "train-mr",
+    "title": "The last train",
+    "scene": {
+      "language": "mr",
+      "usual": "तू",
+      "episode": 4,
+      "known": {
+        "departure": 2
+      },
+      "takes": [
+        {
+          "line": "शेवटची गाडी निघून गेली आहे.",
+          "facts": [
+            "departure"
+          ]
+        },
+        {
+          "line": "पुढची गाडी सकाळी सहा वाजता येईल.",
+          "facts": [
+            "timetable"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "tea-en",
+    "title": "The invitation",
+    "scene": {
+      "language": "en",
+      "usual": "",
+      "episode": 4,
+      "known": {},
+      "takes": [
+        {
+          "line": "Want some tea?",
+          "facts": []
+        },
+        {
+          "line": "Would you care for some tea?",
+          "facts": []
+        }
+      ]
+    }
+  },
+  {
+    "id": "card-en",
+    "title": "The wedding venue",
+    "scene": {
+      "language": "en",
+      "usual": "",
+      "episode": 4,
+      "known": {
+        "wedding": 4,
+        "venue": 5
+      },
+      "takes": [
+        {
+          "line": "Your wedding invitation came in the mail today.",
+          "facts": [
+            "wedding"
+          ]
+        },
+        {
+          "line": "The wedding is on Sunday at the hotel by the lake.",
+          "facts": [
+            "wedding",
+            "venue"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "train-en",
+    "title": "The last train",
+    "scene": {
+      "language": "en",
+      "usual": "",
+      "episode": 4,
+      "known": {
+        "departure": 2
+      },
+      "takes": [
+        {
+          "line": "The last train has already left.",
+          "facts": [
+            "departure"
+          ]
+        },
+        {
+          "line": "The next train arrives at six in the morning.",
+          "facts": [
+            "timetable"
+          ]
+        }
+      ]
+    }
+  }
+]

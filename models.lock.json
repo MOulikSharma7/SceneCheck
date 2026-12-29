@@ -1,0 +1,72 @@
+[
+  {
+    "repo": "rhasspy/piper-voices",
+    "rev": "b35e8d70c72a6e090b48d2886a80bce91d8a9593",
+    "file": "en/en_US/lessac/medium/en_US-lessac-medium.onnx",
+    "path": "piper/en_US-lessac-medium.onnx",
+    "sha256": "5efe09e69902187827af646e1a6e9d269dee769f9877d17b16b1b46eeaaf019f"
+  },
+  {
+    "repo": "rhasspy/piper-voices",
+    "rev": "b35e8d70c72a6e090b48d2886a80bce91d8a9593",
+    "file": "en/en_US/lessac/medium/en_US-lessac-medium.onnx.json",
+    "path": "piper/en_US-lessac-medium.onnx.json",
+    "sha256": "efe19c417bed055f2d69908248c6ba650fa135bc868b0e6abb3da181dab690a0"
+  },
+  {
+    "repo": "rhasspy/piper-voices",
+    "rev": "b35e8d70c72a6e090b48d2886a80bce91d8a9593",
+    "file": "hi/hi_IN/priyamvada/medium/hi_IN-priyamvada-medium.onnx",
+    "path": "piper/hi_IN-priyamvada-medium.onnx",
+    "sha256": "aa63bcf2cd493b55a450f280e23cf77f03afc9af7015e6e5acd43b652f166c88"
+  },
+  {
+    "repo": "rhasspy/piper-voices",
+    "rev": "b35e8d70c72a6e090b48d2886a80bce91d8a9593",
+    "file": "hi/hi_IN/priyamvada/medium/hi_IN-priyamvada-medium.onnx.json",
+    "path": "piper/hi_IN-priyamvada-medium.onnx.json",
+    "sha256": "5efc0ccf7529f3528996d46e0fac1f969f681d44a8e55bfa6236ff8841b5d52d"
+  },
+  {
+    "repo": "rhasspy/piper-voices",
+    "rev": "b35e8d70c72a6e090b48d2886a80bce91d8a9593",
+    "file": "mr/mr_IN/google/medium/mr_IN-google-medium.onnx",
+    "path": "piper/mr_IN-google-medium.onnx",
+    "sha256": "c6a6e32a2e0791e0651a2df6758c46d06f1edf7c7041a0c2671657836343ccf0"
+  },
+  {
+    "repo": "rhasspy/piper-voices",
+    "rev": "b35e8d70c72a6e090b48d2886a80bce91d8a9593",
+    "file": "mr/mr_IN/google/medium/mr_IN-google-medium.onnx.json",
+    "path": "piper/mr_IN-google-medium.onnx.json",
+    "sha256": "69f67397abae6715d0f44366437817d7cbf8b3d72fe293be07d712f5979b05cc"
+  },
+  {
+    "repo": "Systran/faster-whisper-small",
+    "rev": "536b0662742c02347bc0e980a01041f333bce120",
+    "file": "config.json",
+    "path": "small/config.json",
+    "sha256": "b55496ac7940a7ae47d2c01eab40edfd8701feec1229d9cce3b40014383fb828"
+  },
+  {
+    "repo": "Systran/faster-whisper-small",
+    "rev": "536b0662742c02347bc0e980a01041f333bce120",
+    "file": "model.bin",
+    "path": "small/model.bin",
+    "sha256": "3e305921506d8872816023e4c273e75d2419fb89b24da97b4fe7bce14170d671"
+  },
+  {
+    "repo": "Systran/faster-whisper-small",
+    "rev": "536b0662742c02347bc0e980a01041f333bce120",
+    "file": "tokenizer.json",
+    "path": "small/tokenizer.json",
+    "sha256": "fb7b63191e9bb045082c79fd742a3106a12c99513ab30df4a0d47fa6cb6fd0ab"
+  },
+  {
+    "repo": "Systran/faster-whisper-small",
+    "rev": "536b0662742c02347bc0e980a01041f333bce120",
+    "file": "vocabulary.txt",
+    "path": "small/vocabulary.txt",
+    "sha256": "34ce3fe1c5041027b3f8d42912270993f986dbc4bb34cf27f951e34a1e453913"
+  }
+]
